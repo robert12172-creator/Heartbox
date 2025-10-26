@@ -1,0 +1,19 @@
+{
+  "name": "heartbox-mvp",
+  "private": true,
+  "version": "1.0.0",
+  "description": "HeartBox MVP - React (Vite) + Node/Express, ready for Render",
+  "scripts": {
+    "postinstall": "npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "dev": "node server/index.js",
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "path-to-regexp": "^6.2.1"
+  }
+}
